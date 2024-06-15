@@ -8,10 +8,11 @@
 
 # Sobre
 
-Este repositório documenta todas as etapas da implementação de um servidor Linux, conforme proposto pelo professor [Paulo Henrique Barbosa](https://github.com/agenteph) na disciplina Redes de Computadores II, do curso de Ciência da Computação, no Instituto Federal de Educação, Ciência e Tecnologia do Maranhão - Campus Imperatriz (IFMA). O projeto apresenta um tutorial detalhado sobre a implementação de diversos serviços em um servidor Windows, incluindo:
+Esta Wiki documenta todas as etapas da implementação de um servidor Windows, conforme proposto pelo professor [Paulo Henrique Barbosa](https://github.com/agenteph) na disciplina Redes de Computadores II, do curso de Ciência da Computação, no Instituto Federal de Educação, Ciência e Tecnologia do Maranhão - Campus Imperatriz (IFMA). O projeto apresenta um tutorial detalhado sobre a implementação de diversos serviços em um servidor Windows, incluindo:
 
+- Instalação e Configuração
 - IIS (web) & FTP
-- Compartilhamento de Arquivos
-- Impressoras
+- Compartilhamento de arquivos
+- Serviços de impressão e documentos
 - DHCP
-- Active Directory (AD DC) & Acesso do Cliente
+- AD DC
